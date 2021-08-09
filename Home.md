@@ -30,7 +30,7 @@ Untracked files:
 5 . Add entire project to git : 
 ...\eclipse-workspace\demogit>git add .  -- adds entire project to git
 
-C:\Users\pkulka10\eclipse-workspace\demogit>git status - when you do this , it shows that you still do not have commits as nothing has been pushed 
+C:...\eclipse-workspace\demogit>git status - when you do this , it shows that you still do not have commits as nothing has been pushed 
 On branch master
 No commits yet
 Changes to be committed:
@@ -54,7 +54,7 @@ Changes to be committed:
 		
 	
 		
-...pkulka10\eclipse-workspace\demogit>git commit -m "first commit - Selenium code"  -- -m to add comments , commit code to Git
+...\eclipse-workspace\demogit>git commit -m "first commit - Selenium code"  -- -m to add comments , commit code to Git
 [master (root-commit) 6388a9d] first commit - Selenium code
  16 files changed, 151 insertions(+)
  create mode 100644 .classpath
