@@ -1,10 +1,10 @@
 # GitHub - Terminologies and Simple steps 
 
 ## Terminologies : 
-Pull : Take code from the repository into your local machine 
-Push :  - Move code from local machine into Git
-Remote Origin :  - Git on the server 
-Clone : - Copy an existing repository on Git into local machine 
+* Pull : Take code from the repository into your local machine 
+* Push :  - Move code from local machine into Git
+* Remote Origin :  - Git on the server 
+* Clone : - Copy an existing repository on Git into local machine 
 ***
 ### Commands (in order of execution) 
 1. Create a repository on Github ( Home -> Repositories -> New ) and save 
@@ -31,14 +31,14 @@ To successfully login , you will need to create SSH and store in Git settings:
 Generation of SSH - [generate SSH key](https://docs.joyent.com/public-cloud/getting-started/ssh-keys/generating-an-ssh-key-manually/manually-generating-your-ssh-key-in-windows)
 add ssh key to git - settings -> add ssh key
  
-Entire git process in a nutshell : 
-Git init
-Git add remote origin <url>
-Git status
-Git add
-Git status
-Git commit -m "test comments"
-Git push origin master
+### Entire git process in a nutshell : 
+* Git init
+* Git add remote origin <url>
+* Git status
+* Git add
+* Git status
+* Git commit -m "test comments"
+* Git push origin master
 
 
 
